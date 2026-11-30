@@ -1,22 +1,22 @@
 {{FONT_CSS}}
 *{box-sizing:border-box}
 body{margin:0}
-.frame{position:relative;width:1080px;height:1080px;overflow:hidden;background:#000;color:#fff;font-family:Outfit,Arial,sans-serif}
-.brand,.photo,.friday,.year-label,.offer,.cart-panel,.details{position:absolute}
-.brand{left:778px;top:67px;width:261px;height:32px;object-fit:contain;filter:brightness(0) invert(1)}
-.friday{left:944px;top:96px;font-family:Georgia,serif;font-size:45px;line-height:51px;color:#fff}
-.photo{left:0;top:0;width:721px;height:1080px;object-fit:cover;object-position:center}
-.year-label{left:754px;top:260px;width:310px;height:40px;background:#fff;color:#000;font-size:25px;line-height:40px;text-align:center;font-weight:700;white-space:nowrap}
-.offer{left:768px;top:470px;color:#fff}
-.offer strong{display:block;font-size:76px;line-height:57px;font-weight:700;letter-spacing:-3px}
-.offer b{display:block;margin:8px 0 0 6px;font-size:34px;line-height:35px;font-weight:700;white-space:nowrap}
-.cart-panel{left:617px;top:586px;width:564px;height:88px;background:#000}
-.cart-offer{position:absolute;left:7px;top:7px;width:480px;height:73px;padding:9px 12px;background:#fff;color:#000;white-space:nowrap;font-size:39px;line-height:55px;font-weight:300}
-.cart-offer span{margin-right:10px}
-.cart-offer strong{font-weight:700}
-.details{left:779px;top:795px;width:260px}
-.product-title{font-size:26px;line-height:31px;font-weight:400;overflow-wrap:anywhere}
-.price-row{display:block;margin-top:27px;width:max-content;white-space:nowrap;font-size:26px;line-height:30px;font-weight:400}
-.price-row del{display:block;text-decoration-thickness:2px}
-.price-row strong{display:block;margin-top:4px;font-size:36px;line-height:40px;font-weight:700}
+.frame{position:relative;width:1080px;height:1080px;overflow:hidden;background:#000;color:#70e862;font-family:Outfit,Arial,sans-serif}
+.cyber,.offer,.photo,.details,.disclaimer,.brand{position:absolute}
+.cyber{left:43px;top:152px;font-size:42px;line-height:32px;font-weight:700;letter-spacing:.2px;white-space:nowrap}
+.offer{left:102px;top:268px;width:300px}
+.offer>span{display:block;font-size:31px;line-height:29px;font-weight:400;white-space:nowrap}
+.sixty{position:relative;height:151px;margin-top:15px}
+.sixty i{position:absolute;left:34px;top:0;font-style:normal;font-size:41px;line-height:41px;font-weight:400}
+.sixty strong{position:absolute;left:37px;top:2px;font-size:171px;line-height:127px;letter-spacing:-10px;font-weight:400}
+.sixty em{position:absolute;left:164px;top:67px;font-style:normal;font-size:21px;line-height:21px;font-weight:400}
+.offer>b{display:block;margin-left:21px;margin-top:-1px;font-size:58px;line-height:53px;font-weight:500}
+.photo{left:459px;top:118px;width:563px;height:844px;object-fit:cover;object-position:center}
+.details{left:64px;top:624px;width:339px}
+.product-title{font-size:27px;line-height:32px;font-weight:400;overflow-wrap:anywhere}
+.price-row{display:flex;align-items:baseline;gap:34px;margin:18px 0 0 47px;width:max-content;white-space:nowrap;font-size:25px;line-height:28px;font-weight:400}
+.price-row del{text-decoration-thickness:2px}
+.price-row strong{font-size:36px;line-height:40px;font-weight:700}
+.disclaimer{left:65px;top:801px;width:334px;text-align:center;font-size:18px;line-height:22px;font-weight:400}
+.brand{left:91px;top:891px;width:285px;height:37px;object-fit:contain;filter:brightness(0) saturate(100%) invert(84%) sepia(40%) saturate(900%) hue-rotate(58deg) brightness(101%) contrast(84%)}
 [hidden]{display:none!important}
