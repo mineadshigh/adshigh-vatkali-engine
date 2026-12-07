@@ -1,20 +1,5 @@
 {{FONT_CSS}}
-*{box-sizing:border-box}
-body{margin:0}
-.frame{position:relative;width:1080px;height:1080px;overflow:hidden;color:#f7f5f1;font-family:Outfit,Arial,sans-serif;background:radial-gradient(ellipse at 97% 50%,#858a8d 0,#58636f 28%,#1d293a 67%,#071323 100%)}
-.background{position:absolute;inset:0;width:100%;height:100%}
-.photo,.winter,.subtitle,.offer,.details,.brand{position:absolute;z-index:1}
-.photo{left:71px;top:112px;width:571px;height:856px;object-fit:cover;object-position:center}
-.winter{left:683px;top:126px;width:360px;font-size:54px;line-height:40px;font-weight:700;letter-spacing:1.5px;white-space:nowrap}
-.subtitle{left:737px;top:183px;font-size:31px;line-height:30px;font-weight:300;white-space:nowrap}
-.offer{left:742px;top:327px;width:250px}
-.offer span{display:block;margin-left:3px;font-size:28px;line-height:22px;font-weight:500;white-space:nowrap}
-.offer strong{display:block;margin-top:14px;font-size:100px;line-height:86px;font-weight:400;letter-spacing:-6px}
-.offer b{display:block;margin-top:14px;font-size:59px;line-height:56px;font-weight:500}
-.details{left:700px;top:647px;width:339px}
-.product-title{font-size:25px;line-height:30px;font-weight:400;overflow-wrap:anywhere}
-.price-row{display:flex;align-items:baseline;gap:4px;margin:25px 0 0 28px;width:270px;height:67px;padding:17px 13px;border:2px solid #f7f5f1;white-space:nowrap;font-size:25px;line-height:28px;font-weight:400}
-.price-row del{text-decoration-thickness:2px}
-.price-row strong{font-size:36px;line-height:38px;font-weight:700}
-.brand{left:697px;top:926px;width:329px;height:42px;object-fit:contain;filter:brightness(0) invert(1)}
-[hidden]{display:none!important}
+*{box-sizing:border-box}body{margin:0}.frame{position:relative;width:1080px;height:1080px;overflow:hidden;background:#fff;color:#000;font-family:Outfit,Arial,sans-serif}.brand,.photo,.year,.offer{position:absolute}.brand{left:386px;top:71px;width:309px;height:41px;object-fit:contain;filter:brightness(0)}.photo{top:173px;width:490px;height:734px;object-fit:cover;object-position:center}.primary{left:46px}.secondary{left:544px}.year{left:81px;top:949px;font-size:32px;line-height:36px;font-weight:700}.offer{right:90px;top:943px;text-align:right}.small{font-size:21px;line-height:23px;font-weight:500}.big{display:flex;align-items:baseline;white-space:nowrap;gap:3px}.big strong,.big b{font-size:51px;line-height:54px;font-weight:700}.big span{font-size:11px;writing-mode:vertical-rl;transform:rotate(180deg);line-height:10px;font-weight:600}
+/* PSD: Outfit ExtraBold ve SemiBold */
+.small{font-weight:600}.big strong,.big b{font-weight:800}.big span{position:relative;display:inline-block;width:11px;height:44px;writing-mode:initial;transform:none}.big span i{position:absolute;left:50%;top:50%;font-style:normal;font-size:11px;line-height:1;white-space:nowrap;transform:translate(-50%,-50%) rotate(-90deg)}
+.small{font-weight:500;transform:scale(.95,.93);transform-origin:right bottom}
